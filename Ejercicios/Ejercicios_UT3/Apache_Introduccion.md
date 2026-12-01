@@ -35,7 +35,7 @@ Este documento recoge el trabajo realizado en el módulo de Despliegue de Aplica
 
 ### Contexto
 
-Este proyecto se realiza en el centro **[nombre del centro]**, dentro del ciclo formativo de Grado Superior de Desarrollo de Aplicaciones Web (DAW), en el segundo curso. Es un trabajo individual del módulo **Despliegue de Aplicaciones Web**, cuyo objetivo es aprender a documentar un proyecto técnico tomando como ejemplo la instalación y configuración de un servidor web.
+Este proyecto se realiza en el centro **IES Juan Bosco**, dentro del ciclo formativo de Grado Superior de Desarrollo de Aplicaciones Web (DAW), en el segundo curso. Es un trabajo individual del módulo **Despliegue de Aplicaciones Web**, cuyo objetivo es aprender a documentar un proyecto técnico tomando como ejemplo la instalación y configuración de un servidor web.
 
 El entorno de trabajo es una máquina virtual llamada **Ubuntu-DAW2DAW**, con **Ubuntu 24.04 LTS**, creada en **VirtualBox**. En ella se ha instalado **Docker**, que permite ejecutar servidores web y de aplicaciones en contenedores. Sobre este entorno se instalará el servidor web **Apache HTTP Server**.
 
