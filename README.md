@@ -14,5 +14,9 @@ Portfolio de **Sergio Segoviano Gálvez** · 2º DAW · Despliegue de Aplicacion
 [Diario](./Diario/Diario_UT3.md)  
 [Ejercicios](./Ejercicios/Ejercicios_UT3.md)
 
+## Unidad 4: Servidores web (Tomcat)
+[Diario](./Diario/Diario_UT4.md)  
+[Ejercicios](./Ejercicios/Ejercicios_UT4.md)
+
 ## Seguridad del repositorio
 [Política de seguridad (SECURITY.md)](./SECURITY.md)
